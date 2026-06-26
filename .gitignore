@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Encrypted source files and decrypted output (never commit personal media)
+*.lsa
+*.lsav
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.mkv
+*.webp
+converted/
